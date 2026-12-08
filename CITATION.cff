@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Gonzalez-Silvera"
+    given-names: "Daniel"
+    orcid: "https://orcid.org/0000-0002-0278-5724"
+title: "Cell_death_classification"
+version: 1.0.0
+date-released: 2026-12-08
+url: "https://github.com/Dagoshi85R/Cell_death_classification"
